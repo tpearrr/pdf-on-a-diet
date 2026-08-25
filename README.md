@@ -62,8 +62,10 @@ chmod +x run_mac.command
 ```
 
 `run_mac.command` è l'equivalente di `launch.vbs`: al primo avvio crea l'ambiente virtuale,
-installa le dipendenze e lancia l'app. Dopo il `chmod` iniziale puoi avviarlo con un
-**doppio clic dal Finder**.
+installa le dipendenze e lancia l'app. Poi puoi avviarlo con un **doppio clic dal Finder**.
+
+> Il permesso di esecuzione è già registrato nel repository: il `chmod +x` serve solo se hai
+> scaricato il progetto come archivio ZIP, formato che non conserva i permessi dei file.
 
 Preferisci i passaggi manuali?
 
