@@ -1,0 +1,5 @@
+# --- Dipendenze di sviluppo e packaging di "PDF on a Diet" ---
+# Installa con:  pip install -r requirements-dev.txt
+
+# Creazione degli eseguibili (.app su macOS, .exe su Windows)
+pyinstaller>=6.6.0

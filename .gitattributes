@@ -1,0 +1,28 @@
+# Normalizzazione dei fine-riga.
+#
+# Regola critica: gli script per macOS/Linux DEVONO restare con fine-riga LF.
+# Un file .sh o .command salvato con CRLF fallisce all'avvio su macOS con
+# l'errore "bad interpreter: /usr/bin/env bash^M".
+
+* text=auto eol=lf
+
+# --- Script e sorgenti Unix-first: sempre LF ---
+*.sh        text eol=lf
+*.command   text eol=lf
+*.py        text eol=lf
+*.spec      text eol=lf
+*.md        text eol=lf
+*.txt       text eol=lf
+
+# --- Script Windows: CRLF (richiesto da Windows Script Host per i .vbs) ---
+*.ps1       text eol=crlf
+*.vbs       text eol=crlf
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+
+# --- Binari: nessuna conversione ---
+*.png       binary
+*.ico       binary
+*.icns      binary
+*.pdf       binary
+*.dmg       binary

@@ -1,0 +1,13 @@
+# --- Dipendenze runtime di "PDF on a Diet" ---
+
+# UI moderna in stile Windows 11 (Dark/Light mode, angoli arrotondati)
+customtkinter>=5.2.2
+
+# Supporto Drag & Drop nativo per Tkinter
+tkinterdnd2>=0.4.2
+
+# Lettura metadati / validazione / fallback di compressione PDF
+pypdf>=4.2.0
+
+# Icone e immagini per la UI (richiesto da customtkinter per le immagini)
+Pillow>=10.3.0
